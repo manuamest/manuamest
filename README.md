@@ -100,7 +100,7 @@ class Experience:
 | **[STACKSPECT](https://github.com/STACKSPECT)** 🏆 | Robotic arm that stacks pallets without tipping them over, plus the observability platform that scores each run | Python · MuJoCo · Next.js · Supabase |
 | **[EchoLook](https://github.com/EchoLook/echolook)** 🏆 | Find, try on and buy clothes using voice and visual AI | Vue · Node.js · PyTorch · Gemini · Whisper |
 | **[ShelfPickVA](https://github.com/manuamest/ShelfPickVA)** | Bottle detection and shelf interaction with ROI configuration | Python · YOLO · OpenCV |
-| **[Localdeck](https://github.com/manuamest/localdeck)** | Zero-config dashboard that discovers your local services | FastAPI · React · TypeScript · Docker |
+| **[Localdeck](https://github.com/manuamest/localdeck)** | Browser extension that lists every port listening on localhost, with name, icon and process. [Try it](https://manuamest.github.io/localdeck/) | JavaScript · Manifest V3 · Shell |
 | **[Diffy](https://github.com/manuamest/diffy)** | Lightweight, fast and beautiful code comparison tool | JavaScript |
 
 ---
